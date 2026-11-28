@@ -1,1 +1,0 @@
-# ajian-autoclicker
